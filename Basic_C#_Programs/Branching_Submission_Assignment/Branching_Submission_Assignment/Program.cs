@@ -16,7 +16,7 @@ namespace Branching_Submission_Assignment
             Console.WriteLine("Please enter the package weight:"); //Prompt user to enter package weight
             int weight = Convert.ToInt32(Console.ReadLine()); //Convert user input to integer
 
-            if (weight >= currentWeight) //Check if weight is greater than or equal to 50
+            if (weight > currentWeight) //Check if weight is greater than or equal to 50
             {
                 Console.WriteLine("Package too heavy to be shipped via Package Express. Have a good day.");
                 Console.ReadLine();

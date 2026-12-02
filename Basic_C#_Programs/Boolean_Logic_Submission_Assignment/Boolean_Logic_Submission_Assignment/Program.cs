@@ -20,7 +20,7 @@ namespace Boolean_Logic_Submission_Assignment
             int numTickets = Convert.ToInt32(Console.ReadLine()); // Read the user's input and convert it to an integer
 
 
-            if (age > 15 && !hasDUI && numTickets < 3) // Check if the user meets all the conditions for insurance qualification
+            if (age > 15 && !hasDUI && numTickets <= 3) // Check if the user meets all the conditions for insurance qualification
             {
                 Console.WriteLine("You are qualified for insurance."); // If the user meets all the conditions, they are qualified for insurance
             }
