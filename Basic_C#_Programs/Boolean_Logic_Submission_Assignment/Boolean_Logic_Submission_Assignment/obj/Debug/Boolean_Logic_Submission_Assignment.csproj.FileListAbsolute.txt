@@ -1,0 +1,7 @@
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Boolean_Logic_Submission_Assignment\Boolean_Logic_Submission_Assignment\bin\Debug\Boolean_Logic_Submission_Assignment.exe.config
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Boolean_Logic_Submission_Assignment\Boolean_Logic_Submission_Assignment\bin\Debug\Boolean_Logic_Submission_Assignment.exe
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Boolean_Logic_Submission_Assignment\Boolean_Logic_Submission_Assignment\bin\Debug\Boolean_Logic_Submission_Assignment.pdb
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Boolean_Logic_Submission_Assignment\Boolean_Logic_Submission_Assignment\obj\Debug\Boolean_Logic_Submission_Assignment.csproj.AssemblyReference.cache
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Boolean_Logic_Submission_Assignment\Boolean_Logic_Submission_Assignment\obj\Debug\Boolean_Logic_Submission_Assignment.csproj.CoreCompileInputs.cache
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Boolean_Logic_Submission_Assignment\Boolean_Logic_Submission_Assignment\obj\Debug\Boolean_Logic_Submission_Assignment.exe
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Boolean_Logic_Submission_Assignment\Boolean_Logic_Submission_Assignment\obj\Debug\Boolean_Logic_Submission_Assignment.pdb
