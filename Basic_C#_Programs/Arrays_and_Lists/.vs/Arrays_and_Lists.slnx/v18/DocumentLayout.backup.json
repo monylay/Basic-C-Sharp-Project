@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Arrays_and_Lists\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7CC8082F-7B8F-4EEC-971F-B6344EA4672F}|Arrays_and_Lists\\Arrays_and_Lists.csproj|c:\\users\\monylay\\documents\\github\\basic-c-sharp-project\\basic_c#_programs\\arrays_and_lists\\arrays_and_lists\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CC8082F-7B8F-4EEC-971F-B6344EA4672F}|Arrays_and_Lists\\Arrays_and_Lists.csproj|solutionrelative:arrays_and_lists\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Arrays_and_Lists\\Arrays_and_Lists\\Program.cs",
+              "RelativeDocumentMoniker": "Arrays_and_Lists\\Program.cs",
+              "ToolTip": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Arrays_and_Lists\\Arrays_and_Lists\\Program.cs",
+              "RelativeToolTip": "Arrays_and_Lists\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwDAAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T16:04:56.772Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
