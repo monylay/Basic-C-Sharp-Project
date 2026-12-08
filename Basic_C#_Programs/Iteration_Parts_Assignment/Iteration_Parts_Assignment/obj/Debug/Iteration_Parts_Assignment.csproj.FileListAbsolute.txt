@@ -1,0 +1,7 @@
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Iteration_Parts_Assignment\Iteration_Parts_Assignment\bin\Debug\Iteration_Parts_Assignment.exe.config
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Iteration_Parts_Assignment\Iteration_Parts_Assignment\bin\Debug\Iteration_Parts_Assignment.exe
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Iteration_Parts_Assignment\Iteration_Parts_Assignment\bin\Debug\Iteration_Parts_Assignment.pdb
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Iteration_Parts_Assignment\Iteration_Parts_Assignment\obj\Debug\Iteration_Parts_Assignment.csproj.AssemblyReference.cache
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Iteration_Parts_Assignment\Iteration_Parts_Assignment\obj\Debug\Iteration_Parts_Assignment.csproj.CoreCompileInputs.cache
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Iteration_Parts_Assignment\Iteration_Parts_Assignment\obj\Debug\Iteration_Parts_Assignment.exe
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Iteration_Parts_Assignment\Iteration_Parts_Assignment\obj\Debug\Iteration_Parts_Assignment.pdb
