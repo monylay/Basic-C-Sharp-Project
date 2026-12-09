@@ -7,7 +7,7 @@
       "RelativeMoniker": "D:0:0:{6E34B241-7DB0-4398-A0C5-04DBDC4ED6BE}|Calling_Methods\\Calling_Methods.csproj|solutionrelative:calling_methods\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6E34B241-7DB0-4398-A0C5-04DBDC4ED6BE}|Calling_Methods\\Calling_Methods.csproj|c:\\users\\monylay\\documents\\github\\basic-c-sharp-project\\basic_c#_programs\\calling_methods\\calling_methods\\mathoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6E34B241-7DB0-4398-A0C5-04DBDC4ED6BE}|Calling_Methods\\Calling_Methods.csproj|C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Calling_Methods\\calling_methods\\mathoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6E34B241-7DB0-4398-A0C5-04DBDC4ED6BE}|Calling_Methods\\Calling_Methods.csproj|solutionrelative:calling_methods\\mathoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -34,8 +34,7 @@
               "RelativeToolTip": "Calling_Methods\\MathOperations.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T19:42:58.151Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T19:42:58.151Z"
             },
             {
               "$type": "Document",
