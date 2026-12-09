@@ -1,0 +1,7 @@
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Method_Class_Submission\Method_Class_Submission\bin\Debug\Method_Class_Submission.exe.config
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Method_Class_Submission\Method_Class_Submission\bin\Debug\Method_Class_Submission.exe
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Method_Class_Submission\Method_Class_Submission\bin\Debug\Method_Class_Submission.pdb
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Method_Class_Submission\Method_Class_Submission\obj\Debug\Method_Class_Submission.csproj.AssemblyReference.cache
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Method_Class_Submission\Method_Class_Submission\obj\Debug\Method_Class_Submission.csproj.CoreCompileInputs.cache
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Method_Class_Submission\Method_Class_Submission\obj\Debug\Method_Class_Submission.exe
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Method_Class_Submission\Method_Class_Submission\obj\Debug\Method_Class_Submission.pdb
