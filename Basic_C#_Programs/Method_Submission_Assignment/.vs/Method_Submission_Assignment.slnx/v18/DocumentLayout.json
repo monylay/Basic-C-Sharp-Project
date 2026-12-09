@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Method_Submission_Assignment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4798E7C5-70D9-4DB0-9E54-C4A73CC06FE6}|Method_Submission_Assignment\\Method_Submission_Assignment.csproj|c:\\users\\monylay\\documents\\github\\basic-c-sharp-project\\basic_c#_programs\\method_submission_assignment\\method_submission_assignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4798E7C5-70D9-4DB0-9E54-C4A73CC06FE6}|Method_Submission_Assignment\\Method_Submission_Assignment.csproj|solutionrelative:method_submission_assignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4798E7C5-70D9-4DB0-9E54-C4A73CC06FE6}|Method_Submission_Assignment\\Method_Submission_Assignment.csproj|c:\\users\\monylay\\documents\\github\\basic-c-sharp-project\\basic_c#_programs\\method_submission_assignment\\method_submission_assignment\\math.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4798E7C5-70D9-4DB0-9E54-C4A73CC06FE6}|Method_Submission_Assignment\\Method_Submission_Assignment.csproj|solutionrelative:method_submission_assignment\\math.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Math.cs",
+              "DocumentMoniker": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Method_Submission_Assignment\\Method_Submission_Assignment\\Math.cs",
+              "RelativeDocumentMoniker": "Method_Submission_Assignment\\Math.cs",
+              "ToolTip": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Method_Submission_Assignment\\Method_Submission_Assignment\\Math.cs",
+              "RelativeToolTip": "Method_Submission_Assignment\\Math.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:51:40.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Method_Submission_Assignment\\Method_Submission_Assignment\\Program.cs",
+              "RelativeDocumentMoniker": "Method_Submission_Assignment\\Program.cs",
+              "ToolTip": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Method_Submission_Assignment\\Method_Submission_Assignment\\Program.cs",
+              "RelativeToolTip": "Method_Submission_Assignment\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwCAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:50:59.754Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
