@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Abstract_Class_Submission\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AD1BB668-647E-4466-8083-A0A08AC71633}|Abstract_Class_Submission\\Abstract_Class_Submission.csproj|c:\\users\\monylay\\documents\\github\\basic-c-sharp-project\\basic_c#_programs\\abstract_class_submission\\abstract_class_submission\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD1BB668-647E-4466-8083-A0A08AC71633}|Abstract_Class_Submission\\Abstract_Class_Submission.csproj|C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Abstract_Class_Submission\\abstract_class_submission\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD1BB668-647E-4466-8083-A0A08AC71633}|Abstract_Class_Submission\\Abstract_Class_Submission.csproj|solutionrelative:abstract_class_submission\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD1BB668-647E-4466-8083-A0A08AC71633}|Abstract_Class_Submission\\Abstract_Class_Submission.csproj|c:\\users\\monylay\\documents\\github\\basic-c-sharp-project\\basic_c#_programs\\abstract_class_submission\\abstract_class_submission\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD1BB668-647E-4466-8083-A0A08AC71633}|Abstract_Class_Submission\\Abstract_Class_Submission.csproj|C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Abstract_Class_Submission\\abstract_class_submission\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD1BB668-647E-4466-8083-A0A08AC71633}|Abstract_Class_Submission\\Abstract_Class_Submission.csproj|solutionrelative:abstract_class_submission\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD1BB668-647E-4466-8083-A0A08AC71633}|Abstract_Class_Submission\\Abstract_Class_Submission.csproj|c:\\users\\monylay\\documents\\github\\basic-c-sharp-project\\basic_c#_programs\\abstract_class_submission\\abstract_class_submission\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AD1BB668-647E-4466-8083-A0A08AC71633}|Abstract_Class_Submission\\Abstract_Class_Submission.csproj|C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Abstract_Class_Submission\\abstract_class_submission\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AD1BB668-647E-4466-8083-A0A08AC71633}|Abstract_Class_Submission\\Abstract_Class_Submission.csproj|solutionrelative:abstract_class_submission\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD1BB668-647E-4466-8083-A0A08AC71633}|Abstract_Class_Submission\\Abstract_Class_Submission.csproj|c:\\users\\monylay\\documents\\github\\basic-c-sharp-project\\basic_c#_programs\\abstract_class_submission\\abstract_class_submission\\iquittable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD1BB668-647E-4466-8083-A0A08AC71633}|Abstract_Class_Submission\\Abstract_Class_Submission.csproj|solutionrelative:abstract_class_submission\\iquittable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -36,7 +40,7 @@
               "RelativeDocumentMoniker": "Abstract_Class_Submission\\Employee.cs",
               "ToolTip": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Abstract_Class_Submission\\Abstract_Class_Submission\\Employee.cs",
               "RelativeToolTip": "Abstract_Class_Submission\\Employee.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-15T16:47:30.757Z",
               "EditorCaption": "",
@@ -64,9 +68,23 @@
               "RelativeDocumentMoniker": "Abstract_Class_Submission\\Program.cs",
               "ToolTip": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Abstract_Class_Submission\\Abstract_Class_Submission\\Program.cs",
               "RelativeToolTip": "Abstract_Class_Submission\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwB4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-15T16:42:09.022Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IQuittable.cs",
+              "DocumentMoniker": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Abstract_Class_Submission\\Abstract_Class_Submission\\IQuittable.cs",
+              "RelativeDocumentMoniker": "Abstract_Class_Submission\\IQuittable.cs",
+              "ToolTip": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Abstract_Class_Submission\\Abstract_Class_Submission\\IQuittable.cs",
+              "RelativeToolTip": "Abstract_Class_Submission\\IQuittable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T17:28:19.492Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }

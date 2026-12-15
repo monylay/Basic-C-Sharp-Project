@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Classes_Objects
 {
-    public class TwentyOne : Game
+    public class TwentyOne : Game, IWalkAway
     {
         public override void Play()
         {
@@ -16,6 +16,10 @@ namespace Classes_Objects
         {
             Console.WriteLine("21 Players: ");
             base.ListPlayers();
+        }
+        public void WalkAway(Player player)
+        {
+            throw new NotImplementedException();
         }
     }
 }
