@@ -11,6 +11,10 @@ namespace Classes_Objects
     {
         static void Main(string[] args)
         {
+
+            //Card card = new Card() { Face = "King", Suit = "Spades" };
+
+
             Deck deck = new Deck();
 
             deck.Shuffle(3);
