@@ -1,0 +1,7 @@
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Operator_submission\Operator_submission\bin\Debug\Operator_submission.exe.config
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Operator_submission\Operator_submission\bin\Debug\Operator_submission.exe
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Operator_submission\Operator_submission\bin\Debug\Operator_submission.pdb
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Operator_submission\Operator_submission\obj\Debug\Operator_submission.csproj.AssemblyReference.cache
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Operator_submission\Operator_submission\obj\Debug\Operator_submission.csproj.CoreCompileInputs.cache
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Operator_submission\Operator_submission\obj\Debug\Operator_submission.exe
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Operator_submission\Operator_submission\obj\Debug\Operator_submission.pdb
