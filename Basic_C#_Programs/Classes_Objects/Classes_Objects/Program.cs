@@ -21,12 +21,15 @@ namespace Classes_Objects
             //game.ListPlayers();
             //Console.ReadLine();
 
-            Game game = new TwentyOne();
-            game.Players = new List<Player>();
-            Player player = new Player();
-            player.Name = "Pomi";
-            game += player;
-            game -= player;
+            ///Overload Opeator///
+            //Game game = new TwentyOne();
+            //game.Players = new List<Player>();
+            //Player player = new Player();
+            //player.Name = "Pomi";
+            //game += player;
+            //game -= player;
+
+            
 
             Deck deck = new Deck();
 
@@ -41,7 +44,7 @@ namespace Classes_Objects
 
             Console.ReadLine();
         }
-
+        
 
 
         //public static Deck Shuffle(Deck deck, int times)

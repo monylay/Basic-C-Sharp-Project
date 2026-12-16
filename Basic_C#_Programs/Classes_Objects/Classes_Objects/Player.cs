@@ -13,13 +13,13 @@ namespace Classes_Objects
         public string Name { get; set; }
         public bool isActivelyPlaying { get; set; }
 
-        public static Game operator+ (Game game, Player player) //overloading operator
+        public static Game operator +(Game game, Player player) //overloading operator
         {
             game.Players.Add(player);
             return game;
         }
 
-        public static Game operator- (Game game, Player player) // subtract operator
+        public static Game operator -(Game game, Player player) // subtract operator
         {
             game.Players.Remove(player);
             return game;
@@ -27,3 +27,4 @@ namespace Classes_Objects
 
     }
 }
+

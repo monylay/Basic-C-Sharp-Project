@@ -1,0 +1,7 @@
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Parsing_Enums_Submission\Parsing_Enums_Submission\bin\Debug\Parsing_Enums_Submission.exe.config
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Parsing_Enums_Submission\Parsing_Enums_Submission\bin\Debug\Parsing_Enums_Submission.exe
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Parsing_Enums_Submission\Parsing_Enums_Submission\bin\Debug\Parsing_Enums_Submission.pdb
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Parsing_Enums_Submission\Parsing_Enums_Submission\obj\Debug\Parsing_Enums_Submission.csproj.AssemblyReference.cache
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Parsing_Enums_Submission\Parsing_Enums_Submission\obj\Debug\Parsing_Enums_Submission.csproj.CoreCompileInputs.cache
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Parsing_Enums_Submission\Parsing_Enums_Submission\obj\Debug\Parsing_Enums_Submission.exe
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\Parsing_Enums_Submission\Parsing_Enums_Submission\obj\Debug\Parsing_Enums_Submission.pdb
