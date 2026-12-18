@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Classes_Objects
 {
-    public class Card
+    public struct Card
     {
        
         public Suit Suit { get; set; }

@@ -1,0 +1,7 @@
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\struct_assignment\struct_assignment\bin\Debug\struct_assignment.exe.config
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\struct_assignment\struct_assignment\bin\Debug\struct_assignment.exe
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\struct_assignment\struct_assignment\bin\Debug\struct_assignment.pdb
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\struct_assignment\struct_assignment\obj\Debug\struct_assignment.csproj.AssemblyReference.cache
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\struct_assignment\struct_assignment\obj\Debug\struct_assignment.csproj.CoreCompileInputs.cache
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\struct_assignment\struct_assignment\obj\Debug\struct_assignment.exe
+C:\Users\MonyLay\Documents\GitHub\Basic-C-Sharp-Project\Basic_C#_Programs\struct_assignment\struct_assignment\obj\Debug\struct_assignment.pdb

@@ -29,18 +29,57 @@ namespace Classes_Objects
             //game += player;
             //game -= player;
 
-            
+
+
 
             Deck deck = new Deck();
 
-            deck.Shuffle(3);
+            //foreach loop//
+            //int counter = 0;
+            //foreach (Card card in deck.Cards)
+            //{
+            //    if (card.Face == Face.Ace)
+            //    {
+            //        counter++;
+            //    }
+            //}
+
+            //Console.WriteLine(counter);
+
+            //end foreach loop//
+
+            //lambda function//
+            //int count = deck.Cards.Count(x => x.Face == Face.Ace);
+
+            //Console.WriteLine(count);
+            ////end lambda function//
+
+            //fast way of filtering list//
+            //List<Card> newList = deck.Cards.Where(x => x.Face == Face.King).ToList();
+           
+            //foreach (Card card in newList)
+            //{
+            //    Console.WriteLine(card.Face);
+            //}
+            //end//
+
+            //another example//
+            //List<int> numberList = new List<int>() { 1, 2, 3, 535, 342, 23 };
+            //int sum = numberList.Sum();
+            //Console.WriteLine(sum);
+            //end example//
 
 
-            foreach (Card card in deck.Cards)
-            {
-                Console.WriteLine(card.Face + " of " + card.Suit);
-            }
-            Console.WriteLine(deck.Cards.Count);
+
+
+            //deck.Shuffle(3);
+
+
+            //foreach (Card card in deck.Cards)
+            //{
+            //    Console.WriteLine(card.Face + " of " + card.Suit);
+            //}
+            //Console.WriteLine(deck.Cards.Count);
 
             Console.ReadLine();
         }

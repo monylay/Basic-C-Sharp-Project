@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{ABDC3249-4B0F-40FB-A450-06C3FED28F83}|Classes_Objects\\Classes_Objects.csproj|C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\classes_objects\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABDC3249-4B0F-40FB-A450-06C3FED28F83}|Classes_Objects\\Classes_Objects.csproj|solutionrelative:classes_objects\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{ABDC3249-4B0F-40FB-A450-06C3FED28F83}|Classes_Objects\\Classes_Objects.csproj|C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\classes_objects\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{ABDC3249-4B0F-40FB-A450-06C3FED28F83}|Classes_Objects\\Classes_Objects.csproj|solutionrelative:classes_objects\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{ABDC3249-4B0F-40FB-A450-06C3FED28F83}|Classes_Objects\\Classes_Objects.csproj|C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\classes_objects\\deck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{ABDC3249-4B0F-40FB-A450-06C3FED28F83}|Classes_Objects\\Classes_Objects.csproj|solutionrelative:classes_objects\\deck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{ABDC3249-4B0F-40FB-A450-06C3FED28F83}|Classes_Objects\\Classes_Objects.csproj|C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\classes_objects\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ABDC3249-4B0F-40FB-A450-06C3FED28F83}|Classes_Objects\\Classes_Objects.csproj|solutionrelative:classes_objects\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{ABDC3249-4B0F-40FB-A450-06C3FED28F83}|Classes_Objects\\Classes_Objects.csproj|C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\classes_objects\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -50,6 +50,47 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Deck.cs",
+              "DocumentMoniker": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\Classes_Objects\\Deck.cs",
+              "RelativeDocumentMoniker": "Classes_Objects\\Deck.cs",
+              "ToolTip": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\Classes_Objects\\Deck.cs",
+              "RelativeToolTip": "Classes_Objects\\Deck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:29:07.871Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\Classes_Objects\\Card.cs",
+              "RelativeDocumentMoniker": "Classes_Objects\\Card.cs",
+              "ToolTip": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\Classes_Objects\\Card.cs",
+              "RelativeToolTip": "Classes_Objects\\Card.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:12:19.607Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\Classes_Objects\\Program.cs",
+              "RelativeDocumentMoniker": "Classes_Objects\\Program.cs",
+              "ToolTip": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\Classes_Objects\\Program.cs",
+              "RelativeToolTip": "Classes_Objects\\Program.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:07:02.696Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 4,
               "Title": "Game.cs",
               "DocumentMoniker": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\Classes_Objects\\Game.cs",
@@ -63,34 +104,6 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Deck.cs",
-              "DocumentMoniker": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\Classes_Objects\\Deck.cs",
-              "RelativeDocumentMoniker": "Classes_Objects\\Deck.cs",
-              "ToolTip": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\Classes_Objects\\Deck.cs",
-              "RelativeToolTip": "Classes_Objects\\Deck.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T18:29:07.871Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Card.cs",
-              "DocumentMoniker": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\Classes_Objects\\Card.cs",
-              "RelativeDocumentMoniker": "Classes_Objects\\Card.cs",
-              "ToolTip": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\Classes_Objects\\Card.cs",
-              "RelativeToolTip": "Classes_Objects\\Card.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBQAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T18:12:19.607Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 3,
               "Title": "Player.cs",
               "DocumentMoniker": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\Classes_Objects\\Player.cs",
@@ -100,21 +113,6 @@
               "ViewState": "AgIAAAUAAAAAAAAAAAAcwBwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-15T16:10:38.776Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\Classes_Objects\\Program.cs",
-              "RelativeDocumentMoniker": "Classes_Objects\\Program.cs",
-              "ToolTip": "C:\\Users\\MonyLay\\Documents\\GitHub\\Basic-C-Sharp-Project\\Basic_C#_Programs\\Classes_Objects\\Classes_Objects\\Program.cs",
-              "RelativeToolTip": "Classes_Objects\\Program.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAUwC4AAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T18:07:02.696Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
